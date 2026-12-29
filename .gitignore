@@ -1,0 +1,62 @@
+# Unity'nin yeniden oluşturduğu klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Build çıktıları
+/[Bb]uild/
+/[Bb]uilds/
+/Data/
+*.apk
+*.aab
+*.unitypackage
+*.symbols.zip
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# İmza anahtarları ve servis ayarları
+*.keystore
+*.jks
+google-services*.json
+GoogleService-Info.plist
+.env
+
+# Dağıtım izni olmayan font dosyaları (oyun hazır SDF dosyalarını kullanıyor)
+/Assets/Fonts/*.ttf*
+/Assets/Fonts/*.otf*
+
+# Başkasına ait müzik ve sesler
+/Assets/Sounds/
+/Assets/Sounds.meta
+
+# Oyunda kullanılmayan dosyalar
+/Assets/Plugins/
+/Assets/Plugins.meta
+/Assets/WebGLTemplates/
+/Assets/WebGLTemplates.meta
+/Assets/Sprites/Batman-Logo2.png*
+/Assets/Sprites/Çalışma Yüzeyi 2.png*
+/Assets/Sprites/İsimsiz-3.png*
+
+# Editör dosyaları
+.vs/
+.vscode/
+.idea/
+.vsconfig
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pdb
+*.mdb
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
