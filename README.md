@@ -12,6 +12,8 @@
 
 A 2D reflex game made with Unity for [Kıraathane Game Jam #1](https://itch.io/jam/kiraathane-game-jam-1/rate/2216491). A ball rolls between neon lasers: reverse its gravity to go from the floor to the ceiling, and only touch the lasers of your own colour.
 
+**Development time:** under 48 hours, the time limit of the jam (11-13 August 2023), followed by a few small updates.
+
 ### How to play
 
 - **Reverse gravity**: the ball falls towards the other side.
@@ -48,6 +50,8 @@ The music is not included in this repository, so the game is silent here. Some i
 ## Français
 
 Un jeu de réflexes 2D réalisé avec Unity pour la [Kıraathane Game Jam #1](https://itch.io/jam/kiraathane-game-jam-1/rate/2216491). Une balle roule entre des lasers néon : inversez sa gravité pour passer du sol au plafond, et ne touchez que les lasers de votre couleur.
+
+**Temps de développement :** moins de 48 heures, la durée de la jam (11-13 août 2023), puis quelques petites mises à jour.
 
 ### Comment jouer
 
